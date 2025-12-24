@@ -1,0 +1,24 @@
+{
+  "sequence": 4,
+  "repairs": [
+    {
+      "_id": "862079a4-97c7-41b3-87e1-736549749e7b",
+      "ticketNumber": "RAD-004",
+      "clientName": "anas",
+      "clientPhone": "23316892",
+      "deviceBrand": "iphone",
+      "deviceModel": "13pro",
+      "depositDate": "2025-12-17T00:00:00.000Z",
+      "expectedReturnDate": "2025-12-26T00:00:00.000Z",
+      "status": "EN_COURS",
+      "description": "bnb",
+      "notes": "",
+      "technician": "",
+      "partsCost": 0,
+      "laborHours": 0,
+      "laborRate": 45,
+      "createdAt": "2025-12-17T01:23:56.478Z",
+      "updatedAt": "2025-12-17T01:23:56.478Z"
+    }
+  ]
+}
